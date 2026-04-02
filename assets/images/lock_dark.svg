@@ -1,0 +1,9 @@
+<svg id="lock-password-svgrepo-com" xmlns="http://www.w3.org/2000/svg" width="72.228" height="72.228" viewBox="0 0 72.228 72.228">
+  <path id="Path_46850" data-name="Path 46850" d="M2,30.468C2,20.82,2,16,5,13s7.822-3,17.471-3H49.759c9.649,0,14.473,0,17.471,3s3,7.822,3,17.471,0,14.473-3,17.471-7.822,3-17.471,3H22.468c-9.649,0-14.473,0-17.471-3S2,40.117,2,30.468Z" transform="translate(0 19.291)" fill="none" stroke="#deadf9" stroke-width="4"/>
+  <path id="Path_46851" data-name="Path 46851" d="M6,29.291V22.468a20.468,20.468,0,0,1,40.937,0v6.823" transform="translate(9.646)" fill="none" stroke="#deadf9" stroke-linecap="round" stroke-width="4"/>
+  <g id="Group_44144" data-name="Group 44144" transform="translate(19.057 46.348)">
+    <path id="Path_46852" data-name="Path 46852" d="M13.823,18.411A3.411,3.411,0,1,1,10.411,15,3.411,3.411,0,0,1,13.823,18.411Z" transform="translate(-7 -15)" fill="#fff"/>
+    <path id="Path_46853" data-name="Path 46853" d="M17.823,18.411A3.411,3.411,0,1,1,14.411,15,3.411,3.411,0,0,1,17.823,18.411Z" transform="translate(2.646 -15)" fill="#fff"/>
+    <path id="Path_46854" data-name="Path 46854" d="M21.823,18.411A3.411,3.411,0,1,1,18.411,15,3.411,3.411,0,0,1,21.823,18.411Z" transform="translate(12.291 -15)" fill="#fff"/>
+  </g>
+</svg>

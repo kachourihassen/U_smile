@@ -1,0 +1,58 @@
+<svg id="Component_154_1" data-name="Component 154 – 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="119" height="129" viewBox="0 0 119 129">
+  <defs>
+    <clipPath id="clip-path">
+      <circle id="Base" cx="43.187" cy="43.187" r="43.187" fill="#81dfcc" style="mix-blend-mode: lighten;isolation: isolate"/>
+    </clipPath>
+    <filter id="Base-2">
+      <feOffset dy="3" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feFlood flood-opacity="0.161" result="color"/>
+      <feComposite operator="out" in="SourceGraphic" in2="blur"/>
+      <feComposite operator="in" in="color"/>
+      <feComposite operator="in" in2="SourceGraphic"/>
+    </filter>
+    <clipPath id="clip-path-2">
+      <circle id="Base-3" data-name="Base" cx="47.186" cy="47.186" r="47.186" fill="#81dfcc" style="mix-blend-mode: lighten;isolation: isolate"/>
+    </clipPath>
+  </defs>
+  <g id="Group_43971" data-name="Group 43971" transform="translate(-22.186 -109)">
+    <g id="Group_38943" data-name="Group 38943" transform="translate(42.498 109)">
+      <g id="Thumb" transform="translate(0 0)" clip-path="url(#clip-path)">
+        <g id="Ellipse_184" data-name="Ellipse 184" transform="translate(12.796 65.58)" fill="none" stroke="#fff" stroke-width="1.5">
+          <ellipse cx="29.591" cy="28.791" rx="29.591" ry="28.791" stroke="none"/>
+          <ellipse cx="29.591" cy="28.791" rx="28.841" ry="28.041" fill="none"/>
+        </g>
+        <g id="Ellipse_185" data-name="Ellipse 185" transform="translate(23.993 22.393)" fill="none" stroke="#fff" stroke-width="1.5">
+          <circle cx="19.194" cy="19.194" r="19.194" stroke="none"/>
+          <circle cx="19.194" cy="19.194" r="18.444" fill="none"/>
+        </g>
+      </g>
+    </g>
+    <g data-type="innerShadowGroup">
+      <circle id="Base-4" data-name="Base" cx="47.186" cy="47.186" r="47.186" transform="translate(34.5 131.393)" fill="#e5e1f0"/>
+      <g transform="matrix(1, 0, 0, 1, 22.19, 109)" filter="url(#Base-2)">
+        <circle id="Base-5" data-name="Base" cx="47.186" cy="47.186" r="47.186" transform="translate(12.31 22.39)" fill="#fff"/>
+      </g>
+      <g id="Base-6" data-name="Base" transform="translate(34.5 131.393)" fill="none" stroke="#0e0867" stroke-miterlimit="10" stroke-width="6">
+        <circle cx="47.186" cy="47.186" r="47.186" stroke="none"/>
+        <circle cx="47.186" cy="47.186" r="50.186" fill="none"/>
+      </g>
+    </g>
+    <g id="Group_38944" data-name="Group 38944" transform="translate(34.5 131.393)">
+      <g id="Thumb-2" data-name="Thumb" transform="translate(0 0)" clip-path="url(#clip-path-2)">
+        <g id="Ellipse_184-2" data-name="Ellipse 184" transform="translate(14.396 71.978)" fill="none" stroke="#fff" stroke-width="1.5">
+          <ellipse cx="32.79" cy="31.99" rx="32.79" ry="31.99" stroke="none"/>
+          <ellipse cx="32.79" cy="31.99" rx="32.04" ry="31.24" fill="none"/>
+        </g>
+        <g id="Ellipse_185-2" data-name="Ellipse 185" transform="translate(25.592 23.993)" fill="none" stroke="#fff" stroke-width="1.5">
+          <ellipse cx="21.593" cy="20.794" rx="21.593" ry="20.794" stroke="none"/>
+          <ellipse cx="21.593" cy="20.794" rx="20.843" ry="20.044" fill="none"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g id="Path_47744" data-name="Path 47744" transform="translate(0 10)" fill="none" opacity="0.471">
+    <path d="M59.5,0A59.5,59.5,0,1,1,0,59.5,59.5,59.5,0,0,1,59.5,0Z" stroke="none"/>
+    <path d="M 59.5 2 C 51.73666381835938 2 44.20661926269531 3.52001953125 37.1190185546875 6.517814636230469 C 33.71233367919922 7.958717346191406 30.42642974853516 9.742263793945312 27.35260009765625 11.81891632080078 C 24.30743408203125 13.87618255615234 21.44384765625 16.23886871337891 18.84134674072266 18.84134674072266 C 16.23886871337891 21.44384765625 13.87618255615234 24.30743408203125 11.81891632080078 27.35260009765625 C 9.742263793945312 30.42642974853516 7.958717346191406 33.71233367919922 6.517814636230469 37.1190185546875 C 3.52001953125 44.20661926269531 2 51.73666381835938 2 59.5 C 2 67.26333618164062 3.52001953125 74.79338073730469 6.517814636230469 81.8809814453125 C 7.958717346191406 85.28766632080078 9.742263793945312 88.57356262207031 11.81891632080078 91.64739990234375 C 13.87618255615234 94.69256591796875 16.23886871337891 97.55615234375 18.84134674072266 100.1586456298828 C 21.44384765625 102.7611312866211 24.30743408203125 105.1238174438477 27.35260009765625 107.1810836791992 C 30.42642974853516 109.2577362060547 33.71233367919922 111.0412826538086 37.1190185546875 112.4821853637695 C 44.20661926269531 115.47998046875 51.73666381835938 117 59.5 117 C 67.26333618164062 117 74.79338073730469 115.47998046875 81.8809814453125 112.4821853637695 C 85.28766632080078 111.0412826538086 88.57356262207031 109.2577362060547 91.64739990234375 107.1810836791992 C 94.69256591796875 105.1238174438477 97.55615234375 102.7611312866211 100.1586456298828 100.1586456298828 C 102.7611312866211 97.55615234375 105.1238174438477 94.69256591796875 107.1810836791992 91.64739990234375 C 109.2577362060547 88.57356262207031 111.0412826538086 85.28766632080078 112.4821853637695 81.8809814453125 C 115.47998046875 74.79338073730469 117 67.26333618164062 117 59.5 C 117 51.73666381835938 115.47998046875 44.20661926269531 112.4821853637695 37.1190185546875 C 111.0412826538086 33.71233367919922 109.2577362060547 30.42642974853516 107.1810836791992 27.35260009765625 C 105.1238174438477 24.30743408203125 102.7611312866211 21.44384765625 100.1586456298828 18.84134674072266 C 97.55615234375 16.23886871337891 94.69256591796875 13.87618255615234 91.64739990234375 11.81891632080078 C 88.57356262207031 9.742263793945312 85.28766632080078 7.958717346191406 81.8809814453125 6.517814636230469 C 74.79338073730469 3.52001953125 67.26333618164062 2 59.5 2 M 59.5 0 C 92.36094665527344 0 119 26.63905334472656 119 59.5 C 119 92.36094665527344 92.36094665527344 119 59.5 119 C 26.63905334472656 119 0 92.36094665527344 0 59.5 C 0 26.63905334472656 26.63905334472656 0 59.5 0 Z" stroke="none" fill="#deadf9"/>
+  </g>
+</svg>

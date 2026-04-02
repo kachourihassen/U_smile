@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="467.114" height="466.958" viewBox="0 0 467.114 466.958">
+  <g id="add-user-circle" transform="translate(7.039 7.02)">
+    <path id="secondary" d="M7,125.608a223.451,223.451,0,0,0,246.789,0A124.139,124.139,0,0,0,7,125.608Z" transform="translate(95.485 287.105)" fill="#906bfc"/>
+    <path id="primary" d="M132.246,10.231A90.869,90.869,0,0,0,107.418,7a99.311,99.311,0,1,0,85.9,148.967" transform="translate(119.206 95.361)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="20"/>
+    <path id="primary-2" data-name="primary" d="M131.139,205.623A124.139,124.139,0,0,0,7,317.348a223.451,223.451,0,0,0,246.789,0,124.139,124.139,0,0,0-122.65-111.725ZM255.279,56.656H354.59M304.934,7v99.311" transform="translate(95.485 95.365)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="20"/>
+    <path id="primary-3" data-name="primary" d="M437.165,300.988A219.974,219.974,0,0,1,384.53,384.41,223.451,223.451,0,1,1,325.936,26.392" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="20"/>
+  </g>
+</svg>

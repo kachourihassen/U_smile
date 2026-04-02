@@ -1,0 +1,15 @@
+<svg id="Composant_587_1" data-name="Composant 587 – 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="31" height="31" viewBox="0 0 31 31">
+  <defs>
+    <linearGradient id="linear-gradient" x1="1" x2="0.087" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#fe1e9a"/>
+      <stop offset="1" stop-color="#fea64c"/>
+    </linearGradient>
+  </defs>
+  <g id="Group_8ss" data-name="Group 8ss">
+    <circle id="Ellipse_1" data-name="Ellipse 1" cx="15.5" cy="15.5" r="15.5" fill="url(#linear-gradient)"/>
+  </g>
+  <g id="alert-svgrepo-com" transform="translate(6.98 6)">
+    <path id="Tracé_52962" data-name="Tracé 52962" d="M15.858,18.624H5.233a3.075,3.075,0,0,1-2.827-4.553L7.718,4.838a3.306,3.306,0,0,1,5.655,0l5.313,9.233a3.075,3.075,0,0,1-2.827,4.553Z" transform="translate(-2.025 -3.245)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+    <path id="Tracé_52963" data-name="Tracé 52963" d="M10.881,15.845a.948.948,0,1,1,.163.523A.957.957,0,0,1,10.881,15.845Zm.307-2.332-.12-4.459a.769.769,0,1,1,1.529,0l-.111,4.459a.649.649,0,0,1-1.3,0Z" transform="translate(-3.317 -3.969)" fill="#fff"/>
+  </g>
+</svg>

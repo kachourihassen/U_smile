@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="801" height="969" viewBox="0 0 801 969">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.5" x2="0.5" y2="0.916" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#511de3" stop-opacity="0.325"/>
+      <stop offset="1" stop-color="#22222f" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path id="Background" d="M0,0H375V830H0Z" transform="translate(224 139)" fill="#c9bcf2"/>
+  <g id="Status_Bars" data-name="Status Bars" transform="translate(224 157)">
+    <rect id="Rectangle" width="375" height="33" fill="none"/>
+  </g>
+  <g id="_3d_Image_with_Elements" data-name="3d Image with Elements" transform="translate(224 89)">
+    <g id="Gradint">
+      <circle id="Ellipse_" data-name="Ellipse " cx="84.5" cy="84.5" r="84.5" transform="translate(258 91)" fill="#f21e76" opacity="0.51"/>
+      <circle id="Ellipse_2" data-name="Ellipse " cx="84.5" cy="84.5" r="84.5" transform="translate(-74 242)" fill="#fbbc04" opacity="0.19"/>
+      <circle id="Ellipse_3" data-name="Ellipse " cx="70" cy="70" r="70" transform="translate(167 61)" fill="#0083fd" opacity="0.19"/>
+      <circle id="Ellipse_4" data-name="Ellipse " cx="70" cy="70" r="70" transform="translate(33 156)" fill="#34a853" opacity="0.19"/>
+      <ellipse id="Ellipse" cx="187.5" cy="71" rx="187.5" ry="71" transform="translate(0 450)" opacity="0.505" fill="url(#linear-gradient)"/>
+    </g>
+    <ellipse id="Shadow" cx="172" cy="17.5" rx="172" ry="17.5" transform="translate(16 474)" fill="#162034" opacity="0.41"/>
+  </g>
+</svg>

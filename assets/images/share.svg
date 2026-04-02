@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="65" height="65" viewBox="0 0 65 65">
+  <g id="Group_51012" data-name="Group 51012" transform="translate(-1647 -329)">
+    <g id="Group_51011" data-name="Group 51011">
+      <g id="Ellipse_1038" data-name="Ellipse 1038" transform="translate(1647 329)" fill="#3f4565" stroke="#3f4565" stroke-width="1">
+        <circle cx="32.5" cy="32.5" r="32.5" stroke="none"/>
+        <circle cx="32.5" cy="32.5" r="32" fill="none"/>
+      </g>
+      <g id="Communication_Share_iOS_Export" data-name="Communication / Share_iOS_Export" transform="translate(1663.219 344.684)">
+        <path id="Vector" d="M11.675,7.605,16.281,3m0,0,4.605,4.605M16.281,3V18.351M8.606,13.746a7.659,7.659,0,0,0-2.71.234,3.072,3.072,0,0,0-1.662,1.662A7.654,7.654,0,0,0,4,18.351v7.368a7.624,7.624,0,0,0,.335,3.235A3.071,3.071,0,0,0,5.676,30.3a7.617,7.617,0,0,0,3.232.334H23.654a7.61,7.61,0,0,0,3.23-.334,3.073,3.073,0,0,0,1.342-1.343,7.612,7.612,0,0,0,.334-3.231V18.351a7.655,7.655,0,0,0-.234-2.71,3.071,3.071,0,0,0-1.661-1.662,7.659,7.659,0,0,0-2.71-.234" transform="translate(0)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

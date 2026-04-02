@@ -1,0 +1,16 @@
+<svg id="Composant_45_1" data-name="Composant 45 – 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="40" height="40" viewBox="0 0 40 40">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_22679" data-name="Rectangle 22679" width="17.66" height="21" fill="#fff"/>
+    </clipPath>
+  </defs>
+  <g id="Groupe_51342" data-name="Groupe 51342" transform="translate(11.058 10)">
+    <g id="Groupe_51246" data-name="Groupe 51246" clip-path="url(#clip-path)">
+      <path id="Tracé_49808" data-name="Tracé 49808" d="M16.907,14.024a2.567,2.567,0,0,0-3.348-.239L9.717,9.943h2.919A.368.368,0,0,0,13,9.575V8.668a4.178,4.178,0,0,0-2.7-3.9,2.615,2.615,0,1,0-2.956,0,4.178,4.178,0,0,0-2.7,3.9v.908a.368.368,0,0,0,.368.368H7.942L4.1,13.785a2.566,2.566,0,1,0,.52.52l3.842-3.842V15.9a2.566,2.566,0,1,0,.735,0V10.463L13.039,14.3a2.565,2.565,0,1,0,3.868-.281M6.95,2.614A1.879,1.879,0,1,1,8.829,4.493,1.881,1.881,0,0,1,6.95,2.614M5.39,8.668a3.439,3.439,0,0,1,6.879,0v.54H5.39ZM3.86,17.133a1.831,1.831,0,1,1,0-2.589,1.833,1.833,0,0,1,0,2.589m6.8,1.3A1.831,1.831,0,1,1,8.829,16.6a1.833,1.833,0,0,1,1.831,1.831m5.727-1.3a1.831,1.831,0,1,1,0-2.589,1.833,1.833,0,0,1,0,2.589" transform="translate(0 0.001)" fill="#fff"/>
+    </g>
+  </g>
+  <g id="Ellipse_1111" data-name="Ellipse 1111" fill="none" stroke="#fff" stroke-width="1">
+    <circle cx="20" cy="20" r="20" stroke="none"/>
+    <circle cx="20" cy="20" r="19.5" fill="none"/>
+  </g>
+</svg>

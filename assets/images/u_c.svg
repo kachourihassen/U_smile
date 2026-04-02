@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="79" height="79" viewBox="0 0 79 79">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.5" y1="-0.179" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#ffd25f"/>
+      <stop offset="1" stop-color="#ef9e00"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="0.5" y1="-0.179" x2="0.5" y2="1.09" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#c17804"/>
+      <stop offset="1" stop-color="#ef9e00"/>
+    </linearGradient>
+    <filter id="Ellipse_2" x="7" y="7" width="65" height="65" filterUnits="userSpaceOnUse">
+      <feOffset dy="3" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feFlood flood-opacity="0.161" result="color"/>
+      <feComposite operator="out" in="SourceGraphic" in2="blur"/>
+      <feComposite operator="in" in="color"/>
+      <feComposite operator="in" in2="SourceGraphic"/>
+    </filter>
+    <linearGradient id="linear-gradient-3" x1="-0.064" y1="0.452" x2="1.316" y2="0.441" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#ffa800"/>
+      <stop offset="1" stop-color="#fdc429"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-4" x1="-0.104" y1="0.353" x2="1.035" y2="0.5" xlink:href="#linear-gradient-3"/>
+  </defs>
+  <g id="Groupe_48507" data-name="Groupe 48507" transform="translate(4439 -3523)">
+    <circle id="Ellipse_1" data-name="Ellipse 1" cx="39.5" cy="39.5" r="39.5" transform="translate(-4439 3523)" fill="url(#linear-gradient)"/>
+    <g data-type="innerShadowGroup">
+      <circle id="Ellipse_2-2" data-name="Ellipse 2" cx="32.5" cy="32.5" r="32.5" transform="translate(-4432 3530)" fill="url(#linear-gradient-2)"/>
+      <g transform="matrix(1, 0, 0, 1, -4439, 3523)" filter="url(#Ellipse_2)">
+        <circle id="Ellipse_2-3" data-name="Ellipse 2" cx="32.5" cy="32.5" r="32.5" transform="translate(7 7)" fill="#fff"/>
+      </g>
+    </g>
+    <g id="coin" transform="translate(-4421.138 3549.455)">
+      <path id="Tracé_19" data-name="Tracé 19" d="M46.912,42.776H39.843V58.637s-.253,5.5,1.565,8.8c0,0,2.863,6.359,11.553,6.4,0,0,7.1.589,10.882-3.623,0,0,3.129-2.407,3.667-8.253V42.77H60.53v14.4s.538,6.942-2.236,9.128c0,0-5.3,3.876-9.59-.4,0,0-2.021-1.451-1.767-8.893l-.019-14.233Z" transform="translate(-31.203 -42.77)" fill="#ffc771"/>
+      <rect id="Rectangle_2415" data-name="Rectangle 2415" width="41.615" height="4.06" transform="translate(1.66 13.523)" fill="#ffc660"/>
+      <rect id="Rectangle_2415-2" data-name="Rectangle 2415" width="41.615" height="4.06" transform="translate(1.66 6.125)" fill="#ffc660"/>
+      <path id="Tracé_20" data-name="Tracé 20" d="M44.292,42.776H37.223V58.637s-.253,5.5,1.565,8.8c0,0,2.863,6.359,11.553,6.4,0,0,7.1.589,10.882-3.623,0,0,3.129-2.407,3.667-8.253V42.77H57.91v14.4s.538,6.942-2.236,9.128c0,0-5.3,3.876-9.59-.4,0,0-2.021-1.451-1.767-8.893L44.3,42.776Z" transform="translate(-30.243 -42.77)" fill="url(#linear-gradient-3)"/>
+      <rect id="Rectangle_2415-3" data-name="Rectangle 2415" width="41.615" height="4.06" transform="translate(0 5.889)" fill="url(#linear-gradient-4)"/>
+      <rect id="Rectangle_2415-4" data-name="Rectangle 2415" width="41.615" height="4.06" transform="translate(0 12.984)" fill="url(#linear-gradient-4)"/>
+    </g>
+    <g id="star" transform="translate(-4437.308 3524.859)">
+      <path id="star-1-svgrepo-com" d="M4.479,5.3l-.986.493.246-.986L3,3.986,4.068,3.9,4.479,3l.411.9,1.068.082-.739.822.246.986Z" transform="translate(32.891 69.489)" fill="#ffecb9" stroke="#ff9d00" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5"/>
+      <path id="star-1-svgrepo-com-2" data-name="star-1-svgrepo-com" d="M4.479,5.3l-.986.493.246-.986L3,3.986,4.068,3.9,4.479,3l.411.9,1.068.082-.739.822.246.986Z" transform="translate(25.834 68.494)" fill="#ffecb9" stroke="#ff9d00" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5"/>
+      <path id="star-1-svgrepo-com-3" data-name="star-1-svgrepo-com" d="M4.479,5.3l-.986.493.246-.986L3,3.986,4.068,3.9,4.479,3l.411.9,1.068.082-.739.822.246.986Z" transform="translate(19.786 66.695)" fill="#ffecb9" stroke="#ff9d00" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5"/>
+      <path id="star-1-svgrepo-com-4" data-name="star-1-svgrepo-com" d="M4.479,5.3l-.986.493.246-.986L3,3.986,4.068,3.9,4.479,3l.411.9,1.068.082-.739.822.246.986Z" transform="translate(14.242 63.902)" fill="#ffecb9" stroke="#ff9d00" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5"/>
+      <path id="star-1-svgrepo-com-5" data-name="star-1-svgrepo-com" d="M4.479,5.3l-.986.493.246-.986L3,3.986,4.068,3.9,4.479,3l.411.9,1.068.082-.739.822.246.986Z" transform="translate(9.533 60.421)" fill="#ffecb9" stroke="#ff9d00" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5"/>
+      <path id="star-1-svgrepo-com-6" data-name="star-1-svgrepo-com" d="M4.479,5.3l-.986.493.246-.986L3,3.986,4.068,3.9,4.479,3l.411.9,1.068.082-.739.822.246.986Z" transform="translate(5.388 56.299)" fill="#ffecb9" stroke="#ff9d00" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5"/>
+      <path id="star-1-svgrepo-com-7" data-name="star-1-svgrepo-com" d="M4.479,5.3l-.986.493.246-.986L3,3.986,4.068,3.9,4.479,3l.411.9,1.068.082-.739.822.246.986Z" transform="translate(2.431 51.823)" fill="#ffecb9" stroke="#ff9d00" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5"/>
+      <path id="star-1-svgrepo-com-8" data-name="star-1-svgrepo-com" d="M4.479,5.3l-.986.493.246-.986L3,3.986,4.068,3.9,4.479,3l.411.9,1.068.082-.739.822.246.986Z" transform="translate(-0.527 46.352)" fill="#ffecb9" stroke="#ff9d00" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5"/>
+      <path id="star-1-svgrepo-com-9" data-name="star-1-svgrepo-com" d="M4.479,5.3l-.986.493.246-.986L3,3.986,4.068,3.9,4.479,3l.411.9,1.068.082-.739.822.246.986Z" transform="translate(-2.502 39.887)" fill="#ffecb9" stroke="#ff9d00" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5"/>
+      <path id="star-1-svgrepo-com-10" data-name="star-1-svgrepo-com" d="M4.479,5.3l-.986.493.246-.986L3,3.986,4.068,3.9,4.479,3l.411.9,1.068.082-.739.822.246.986Z" transform="translate(-3 32.924)" fill="#ffecb9" stroke="#ff9d00" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5"/>
+      <path id="star-1-svgrepo-com-11" data-name="star-1-svgrepo-com" d="M4.479,5.3l-.986.493.246-.986L3,3.986,4.068,3.9,4.479,3l.411.9,1.068.082-.739.822.246.986Z" transform="translate(-2.502 26.459)" fill="#ffecb9" stroke="#ff9d00" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5"/>
+      <path id="star-1-svgrepo-com-12" data-name="star-1-svgrepo-com" d="M4.479,5.3l-.986.493.246-.986L3,3.986,4.068,3.9,4.479,3l.411.9,1.068.082-.739.822.246.986Z" transform="translate(-1.024 20.988)" fill="#ffecb9" stroke="#ff9d00" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5"/>
+      <path id="star-1-svgrepo-com-13" data-name="star-1-svgrepo-com" d="M4.479,5.3l-.986.493.246-.986L3,3.986,4.068,3.9,4.479,3l.411.9,1.068.082-.739.822.246.986Z" transform="translate(1.463 16.014)" fill="#ffecb9" stroke="#ff9d00" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5"/>
+      <path id="star-1-svgrepo-com-14" data-name="star-1-svgrepo-com" d="M4.479,5.3l-.986.493.246-.986L3,3.986,4.068,3.9,4.479,3l.411.9,1.068.082-.739.822.246.986Z" transform="translate(4.42 11.041)" fill="#ffecb9" stroke="#ff9d00" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5"/>
+      <path id="star-1-svgrepo-com-15" data-name="star-1-svgrepo-com" d="M4.479,5.3l-.986.493.246-.986L3,3.986,4.068,3.9,4.479,3l.411.9,1.068.082-.739.822.246.986Z" transform="translate(9.533 6.068)" fill="#ffecb9" stroke="#ff9d00" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5"/>
+      <path id="star-1-svgrepo-com-16" data-name="star-1-svgrepo-com" d="M4.479,5.3l-.986.493.246-.986L3,3.986,4.068,3.9,4.479,3l.411.9,1.068.082-.739.822.246.986Z" transform="translate(14.573 2.586)" fill="#ffecb9" stroke="#ff9d00" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5"/>
+      <path id="star-1-svgrepo-com-17" data-name="star-1-svgrepo-com" d="M4.479,5.3l-.986.493.246-.986L3,3.986,4.068,3.9,4.479,3l.411.9,1.068.082-.739.822.246.986Z" transform="translate(20.117 -0.207)" fill="#ffecb9" stroke="#ff9d00" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5"/>
+      <path id="star-1-svgrepo-com-18" data-name="star-1-svgrepo-com" d="M4.479,5.3l-.986.493.246-.986L3,3.986,4.068,3.9,4.479,3l.411.9,1.068.082-.739.822.246.986Z" transform="translate(26.669 -1.862)" fill="#ffecb9" stroke="#ff9d00" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5"/>
+      <path id="star-1-svgrepo-com-19" data-name="star-1-svgrepo-com" d="M4.479,5.3l-.986.493.246-.986L3,3.986,4.068,3.9,4.479,3l.411.9,1.068.082-.739.822.246.986Z" transform="translate(33.886 -3)" fill="#ffecb9" stroke="#ff9d00" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5"/>
+      <path id="star-1-svgrepo-com-20" data-name="star-1-svgrepo-com" d="M4.479,5.3l-.986.493.246-.986L3,3.986,4.068,3.9,4.479,3l.411.9,1.068.082-.739.822.246.986Z" transform="translate(40.782 -1.862)" fill="#ffecb9" stroke="#ff9d00" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5"/>
+      <path id="star-1-svgrepo-com-21" data-name="star-1-svgrepo-com" d="M4.479,5.3l-.986.493.246-.986L3,3.986,4.068,3.9,4.479,3l.411.9,1.068.082-.739.822.246.986Z" transform="translate(46.326 -0.207)" fill="#ffecb9" stroke="#ff9d00" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5"/>
+      <path id="star-1-svgrepo-com-22" data-name="star-1-svgrepo-com" d="M4.479,5.3l-.986.493.246-.986L3,3.986,4.068,3.9,4.479,3l.411.9,1.068.082-.739.822.246.986Z" transform="translate(51.366 2.28)" fill="#ffecb9" stroke="#ff9d00" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5"/>
+      <path id="star-1-svgrepo-com-23" data-name="star-1-svgrepo-com" d="M4.479,5.3l-.986.493.246-.986L3,3.986,4.068,3.9,4.479,3l.411.9,1.068.082-.739.822.246.986Z" transform="translate(56.103 5.379)" fill="#ffecb9" stroke="#ff9d00" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5"/>
+      <path id="star-1-svgrepo-com-24" data-name="star-1-svgrepo-com" d="M4.479,5.3l-.986.493.246-.986L3,3.986,4.068,3.9,4.479,3l.411.9,1.068.082-.739.822.246.986Z" transform="translate(61.217 9.645)" fill="#ffecb9" stroke="#ff9d00" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5"/>
+      <path id="star-1-svgrepo-com-25" data-name="star-1-svgrepo-com" d="M4.479,5.3l-.986.493.246-.986L3,3.986,4.068,3.9,4.479,3l.411.9,1.068.082-.739.822.246.986Z" transform="translate(64.699 14.618)" fill="#ffecb9" stroke="#ff9d00" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5"/>
+      <path id="star-1-svgrepo-com-26" data-name="star-1-svgrepo-com" d="M4.479,5.3l-.986.493.246-.986L3,3.986,4.068,3.9,4.479,3l.411.9,1.068.082-.739.822.246.986Z" transform="translate(67.656 21.438)" fill="#ffecb9" stroke="#ff9d00" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5"/>
+      <path id="star-1-svgrepo-com-27" data-name="star-1-svgrepo-com" d="M4.479,5.3l-.986.493.246-.986L3,3.986,4.068,3.9,4.479,3l.411.9,1.068.082-.739.822.246.986Z" transform="translate(69.161 27.904)" fill="#ffecb9" stroke="#ff9d00" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5"/>
+      <path id="star-1-svgrepo-com-28" data-name="star-1-svgrepo-com" d="M4.479,5.3l-.986.493.246-.986L3,3.986,4.068,3.9,4.479,3l.411.9,1.068.082-.739.822.246.986Z" transform="translate(40.451 68.494)" fill="#ffecb9" stroke="#ff9d00" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5"/>
+      <path id="star-1-svgrepo-com-29" data-name="star-1-svgrepo-com" d="M4.479,5.3l-.986.493.246-.986L3,3.986,4.068,3.9,4.479,3l.411.9,1.068.082-.739.822.246.986Z" transform="translate(47.507 66.199)" fill="#ffecb9" stroke="#ff9d00" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5"/>
+      <path id="star-1-svgrepo-com-30" data-name="star-1-svgrepo-com" d="M4.479,5.3l-.986.493.246-.986L3,3.986,4.068,3.9,4.479,3l.411.9,1.068.082-.739.822.246.986Z" transform="translate(54.059 63.215)" fill="#ffecb9" stroke="#ff9d00" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5"/>
+      <path id="star-1-svgrepo-com-31" data-name="star-1-svgrepo-com" d="M4.479,5.3l-.986.493.246-.986L3,3.986,4.068,3.9,4.479,3l.411.9,1.068.082-.739.822.246.986Z" transform="translate(59.738 58.241)" fill="#ffecb9" stroke="#ff9d00" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5"/>
+      <path id="star-1-svgrepo-com-32" data-name="star-1-svgrepo-com" d="M4.479,5.3l-.986.493.246-.986L3,3.986,4.068,3.9,4.479,3l.411.9,1.068.082-.739.822.246.986Z" transform="translate(64.214 52.77)" fill="#ffecb9" stroke="#ff9d00" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5"/>
+      <path id="star-1-svgrepo-com-33" data-name="star-1-svgrepo-com" d="M4.479,5.3l-.986.493.246-.986L3,3.986,4.068,3.9,4.479,3l.411.9,1.068.082-.739.822.246.986Z" transform="translate(67.172 46.802)" fill="#ffecb9" stroke="#ff9d00" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5"/>
+      <path id="star-1-svgrepo-com-34" data-name="star-1-svgrepo-com" d="M4.479,5.3l-.986.493.246-.986L3,3.986,4.068,3.9,4.479,3l.411.9,1.068.082-.739.822.246.986Z" transform="translate(69.161 40.834)" fill="#ffecb9" stroke="#ff9d00" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5"/>
+      <path id="star-1-svgrepo-com-35" data-name="star-1-svgrepo-com" d="M4.479,5.3l-.986.493.246-.986L3,3.986,4.068,3.9,4.479,3l.411.9,1.068.082-.739.822.246.986Z" transform="translate(69.658 34.369)" fill="#ffecb9" stroke="#ff9d00" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5"/>
+    </g>
+  </g>
+</svg>

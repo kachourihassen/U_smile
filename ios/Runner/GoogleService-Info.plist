@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>445057399051-d52o70nk3euc10ifn2b9n7kf7tgrkf6n.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.445057399051-d52o70nk3euc10ifn2b9n7kf7tgrkf6n</string>
+	<key>API_KEY</key>
+	<string>AIzaSyD08ZIXz6bJnaLV93jm79lpoAo2sw3m9u8</string>
+	<key>GCM_SENDER_ID</key>
+	<string>445057399051</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.usmile.app</string>
+	<key>PROJECT_ID</key>
+	<string>u-app-e806b</string>
+	<key>STORAGE_BUCKET</key>
+	<string>u-app-e806b.appspot.com</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:445057399051:ios:1f7febf1445a752a3bca0e</string>
+</dict>
+</plist>

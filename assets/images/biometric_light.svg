@@ -1,0 +1,21 @@
+<svg id="Component_154_1" data-name="Component 154 – 1" xmlns="http://www.w3.org/2000/svg" width="110" height="110" viewBox="0 0 110 110">
+  <circle id="Ellipse_709" data-name="Ellipse 709" cx="40.5" cy="40.5" r="40.5" transform="translate(15 15)" fill="#e1dbff"/>
+  <g id="Ellipse_710" data-name="Ellipse 710" transform="translate(7 7)" fill="none" stroke="#d3cafb" stroke-width="2" opacity="0.755">
+    <circle cx="48" cy="48" r="48" stroke="none"/>
+    <circle cx="48" cy="48" r="47" fill="none"/>
+  </g>
+  <g id="Ellipse_711" data-name="Ellipse 711" fill="none" stroke="#d3cafb" stroke-width="2" opacity="0.169">
+    <circle cx="55" cy="55" r="55" stroke="none"/>
+    <circle cx="55" cy="55" r="54" fill="none"/>
+  </g>
+  <path id="Path" d="M6.893,0A27.966,27.966,0,0,0,.538,23.862" transform="translate(27.688 36.967)" fill="none" stroke="#162034" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="3"/>
+  <path id="Path-2" data-name="Path" d="M32.346,5.164A26.5,26.5,0,0,0,11.141.583,26.954,26.954,0,0,0,0,5.833" transform="translate(38.823 26.892)" fill="none" stroke="#6124e6" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="3"/>
+  <path id="Path-3" data-name="Path" d="M6.893,14.317A29.337,29.337,0,0,0,0,0" transform="translate(75.412 35.376)" fill="none" stroke="#162034" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="3"/>
+  <path id="Path-4" data-name="Path" d="M0,26.513A33.461,33.461,0,0,0,6.343,0" transform="translate(48.898 54.996)" fill="none" stroke="#162034" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="3"/>
+  <path id="Path-5" data-name="Path" d="M21.211,8.844q-.185-1.638-.515-3.286l.008,0A6.906,6.906,0,1,0,7.165,8.292C7.364,9.967,9.535,21.813,0,30.755" transform="translate(41.475 48.103)" fill="none" stroke="#162034" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="3"/>
+  <path id="Path-6" data-name="Path" d="M0,19.62A35.775,35.775,0,0,0,6.893,0" transform="translate(55.792 63.48)" fill="none" stroke="#6124e6" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="3"/>
+  <path id="Path-7" data-name="Path" d="M5.71,0A15.766,15.766,0,0,0,5.5,6.6l.015,0A18.949,18.949,0,0,1,0,23.862" transform="translate(35.642 50.754)" fill="none" stroke="#162034" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="3"/>
+  <path id="Path-8" data-name="Path" d="M20.848,39.24a43.161,43.161,0,0,0,3.7-28.2C24.046,8.679,19.974-2.014,8,.335A14.063,14.063,0,0,0,0,4.968" transform="translate(44.126 41.209)" fill="none" stroke="#6124e6" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="3"/>
+  <path id="Path-9" data-name="Path" d="M18.559,0A20.52,20.52,0,0,0,3.351,24.059l.01,0A10.409,10.409,0,0,1,0,33.937" transform="translate(31.399 35.376)" fill="none" stroke="#162034" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="3"/>
+  <path id="Path-10" data-name="Path" d="M17.948,40.83a55.41,55.41,0,0,0,.681-23.944h0C16.78,7.2,8.928.416,0,0" transform="translate(55.792 33.785)" fill="none" stroke="#162034" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="3"/>
+</svg>

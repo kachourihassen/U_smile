@@ -1,0 +1,84 @@
+{
+  "project_info": {
+    "project_number": "445057399051",
+    "project_id": "u-app-e806b",
+    "storage_bucket": "u-app-e806b.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:445057399051:android:fc71fcff3389e0863bca0e",
+        "android_client_info": {
+          "package_name": "com.usmile.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "445057399051-9v430h3ri06l4b739oif80a56dsqpf09.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCijmjq1-gNVzAbL0ajbaCm1JF1UEK1fc4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "445057399051-9v430h3ri06l4b739oif80a56dsqpf09.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "445057399051-d52o70nk3euc10ifn2b9n7kf7tgrkf6n.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.usmile.app",
+                "app_store_id": "1660554981"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:445057399051:android:46bec021a89e95933bca0e",
+        "android_client_info": {
+          "package_name": "com.usmile.uapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "445057399051-9v430h3ri06l4b739oif80a56dsqpf09.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCijmjq1-gNVzAbL0ajbaCm1JF1UEK1fc4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "445057399051-9v430h3ri06l4b739oif80a56dsqpf09.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "445057399051-d52o70nk3euc10ifn2b9n7kf7tgrkf6n.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.usmile.app",
+                "app_store_id": "1660554981"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

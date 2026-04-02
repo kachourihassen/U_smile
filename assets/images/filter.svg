@@ -1,0 +1,9 @@
+<svg id="Component_154_1" data-name="Component 154 – 1" xmlns="http://www.w3.org/2000/svg" width="46" height="37" viewBox="0 0 46 37">
+  <g id="Group_43902" data-name="Group 43902" transform="translate(-326 -36)">
+    <rect id="Rectangle_19444" data-name="Rectangle 19444" width="46" height="37" rx="18.5" transform="translate(326 36)" fill="#511de3" opacity="0.173"/>
+  </g>
+  <g id="filter" transform="translate(13.359 12.898)">
+    <path id="Shape" d="M18.527,1.616H7.04a2.369,2.369,0,0,0-4.492,0H.754a.754.754,0,0,0,0,1.508H2.547a2.369,2.369,0,0,0,4.492,0H18.527a.754.754,0,1,0,0-1.508Z" fill="#0e0867"/>
+    <path id="Shape-2" data-name="Shape" d="M18.527,1.616H16.734a2.369,2.369,0,0,0-4.492,0H.754a.754.754,0,0,0,0,1.508H12.241a2.369,2.369,0,0,0,4.492,0h1.793a.754.754,0,1,0,0-1.508Z" transform="translate(0 6.463)" fill="#0e0867"/>
+  </g>
+</svg>

@@ -1,0 +1,19 @@
+<svg id="Component_2_1" data-name="Component 2 – 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="40" height="41" viewBox="0 0 40 41">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#b45df5"/>
+      <stop offset="1" stop-color="#7f52ff"/>
+    </linearGradient>
+  </defs>
+  <g id="Group_51569" data-name="Group 51569" transform="translate(0)">
+    <rect id="Rectangle_2447" data-name="Rectangle 2447" width="40" height="41" rx="9" transform="translate(0 0)" fill="url(#linear-gradient)"/>
+  </g>
+  <g id="Layer_2" data-name="Layer 2" transform="translate(9.892 10.913)">
+    <g id="Icons" transform="translate(0 0)">
+      <path id="Path_49853" data-name="Path 49853" d="M13.594,18.175H2s0-2.359,3.174-2.968c2.722-.522,2.733-1.348,2.733-1.887V12.76A4.916,4.916,0,0,1,6.488,10.4h0c-.832,0-1.011-1.708-1.011-1.961s-.034-1.277.809-1.277C5.706,5,5.821,3.03,7.307,3.03c3.605-2.487,8.373-.2,6.611,4.131.842,0,.819,1.011.819,1.277s-.2,1.961-1.011,1.961h0A4.906,4.906,0,0,1,12.3,12.757v.536c0,.367-.1,1.1,1.348,1.624l1.489.381" transform="translate(-2 -2.003)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      <path id="Path_49854" data-name="Path 49854" d="M30,42.058,35.391,31.95l5.391,10.108Z" transform="translate(-20.566 -21.86)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      <line id="Line_205" data-name="Line 205" transform="translate(14.825 18.176)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      <line id="Line_206" data-name="Line 206" y2="2.022" transform="translate(14.825 14.133)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+    </g>
+  </g>
+</svg>

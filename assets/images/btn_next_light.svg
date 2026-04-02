@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80">
+  <g id="Next" transform="translate(-148 -651)">
+    <g id="Bg" transform="translate(148 651)" fill="#a944f5" stroke="rgba(255,255,255,0.2)" stroke-width="1">
+      <rect width="80" height="80" rx="36" stroke="none"/>
+      <rect x="0.5" y="0.5" width="79" height="79" rx="35.5" fill="none"/>
+    </g>
+    <g id="Icon_-_Right" data-name="Icon - Right" transform="translate(172 675)">
+      <path id="Vector" d="M20.942,9.723l.009.01a1.329,1.329,0,0,1,.382.93s0,0,0,0,0,0,0,0a1.329,1.329,0,0,1-.382.93l-.01.01-9.332,9.332a1.333,1.333,0,0,1-1.886-1.886L16.781,12H1.333a1.333,1.333,0,0,1,0-2.667H16.781L9.724,2.276A1.333,1.333,0,0,1,11.609.391m0,0,9.333,9.333Z" transform="translate(5.333 5.333)" fill="#fff" fill-rule="evenodd"/>
+    </g>
+  </g>
+</svg>

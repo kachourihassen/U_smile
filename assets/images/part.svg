@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="21.5" height="21.5" viewBox="0 0 21.5 21.5">
+  <g id="part" transform="translate(-1.25 -1.25)">
+    <path id="Path_47929" data-name="Path 47929" d="M3.172,20.828C4.343,22,6.229,22,10,22h4c3.771,0,5.657,0,6.828-1.172S22,17.771,22,14c0-1.17,0-2.158-.035-3M20.828,7.172C19.657,6,17.771,6,14,6H10C6.229,6,4.343,6,3.172,7.172S2,10.229,2,14c0,1.17,0,2.158.035,3" fill="none" stroke="#1c274c" stroke-linecap="round" stroke-width="1.5"/>
+    <path id="Path_47930" data-name="Path 47930" d="M12,2c1.886,0,2.828,0,3.414.586S16,4.114,16,6M8.586,2.586C8,3.172,8,4.114,8,6" fill="none" stroke="#1c274c" stroke-linecap="round" stroke-width="1.5"/>
+    <path id="Path_47931" data-name="Path 47931" d="M12,17.333a1.856,1.856,0,0,0,2-1.667A1.856,1.856,0,0,0,12,14a1.856,1.856,0,0,1-2-1.667,1.856,1.856,0,0,1,2-1.667m0,6.667a1.856,1.856,0,0,1-2-1.667m2,1.667V18m0-8v.667m0,0a1.856,1.856,0,0,1,2,1.667" fill="none" stroke="#1c274c" stroke-linecap="round" stroke-width="1.5"/>
+  </g>
+</svg>

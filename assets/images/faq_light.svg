@@ -1,0 +1,12 @@
+<svg id="Component_1112_1" data-name="Component 1112 – 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="45" height="50" viewBox="0 0 45 50">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="image_placeholder" data-name="image placeholder" width="45" height="50" rx="12" fill="#252d3f"/>
+    </clipPath>
+  </defs>
+  <g id="image">
+    <rect id="image_placeholder-2" data-name="image placeholder" width="45" height="50" rx="12" fill="#fff"/>
+    <path id="image_placeholder_-_Contour" data-name="image placeholder - Contour" d="M12,1A11,11,0,0,0,1,12V38A11,11,0,0,0,12,49H33A11,11,0,0,0,44,38V12A11,11,0,0,0,33,1H12m0-1H33A12,12,0,0,1,45,12V38A12,12,0,0,1,33,50H12A12,12,0,0,1,0,38V12A12,12,0,0,1,12,0Z" fill="rgba(151,151,151,0.09)"/>
+  </g>
+  <path id="question-svgrepo-com" d="M9.788,9.148a4.007,4.007,0,0,1,3.889-2.454c2.406,0,4.041,1.671,4.041,3.367s-1.634,3.367-4.041,3.367a1.347,1.347,0,0,0-1.347,1.347v2.694a1.347,1.347,0,1,0,2.694,0V16a6.245,6.245,0,0,0,5.388-5.938C20.412,6.55,17.222,4,13.677,4a6.688,6.688,0,0,0-6.44,4.281,1.347,1.347,0,0,0,2.55.867Zm3.889,16.4a2.02,2.02,0,1,0-2.02-2.02A2.02,2.02,0,0,0,13.677,25.551Z" transform="translate(8.865 10.949)" fill="#0e0867" fill-rule="evenodd"/>
+</svg>
